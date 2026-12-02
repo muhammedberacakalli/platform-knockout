@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="VIDEO_LINK"><b>▶ Watch the gameplay video</b></a>
+  <a href="https://youtu.be/twuZNA2B06I"><b>▶ Watch the gameplay video</b></a>
 </p>
 
 ---
@@ -58,4 +58,4 @@ Chubby, heavily armed heroes fight on floating platforms. Every hit raises the t
 
 ---
 
-*Source code is private. Built by **Muhammed Bera Çakallı** — [GitHub](GITHUB_PROFILE_LINK) · contact on request.*
+*Source code is private. Built by **Muhammed Bera Çakallı** — [https://github.com/muhammedberacakalli) · contact on request.*
